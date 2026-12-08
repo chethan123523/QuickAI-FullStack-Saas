@@ -139,9 +139,9 @@ export const generateImage = async (req, res) => {
         const { prompt, publish } = req.body;
         const plan = req.plan;
 
-        // if(plan!== 'premium'){
-        //    return res.json({success:false,message:"This feature is only availabel for premium subscriptions."})
-        //}
+         if(plan!== 'premium'){
+            return res.json({success:false,message:"This feature is only availabel for premium subscriptions."})
+        }
         const formData = new FormData()
         formData.append('prompt', prompt)
         const { data } = await axios.post('https://clipdrop-api.co/text-to-image/v1', formData, {
