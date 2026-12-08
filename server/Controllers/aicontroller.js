@@ -188,9 +188,9 @@ export const removeImageBackground = async (req, res) => {
         const image = req.file;
         const plan = req.plan;
 
-        //if (plan !== 'premium') {
-          //  return res.json({ success: false, message: "This feature is only availabel for premium subscriptions." })
-        //}
+        if (plan !== 'premium') {
+            return res.json({ success: false, message: "This feature is only availabel for premium subscriptions." })
+        }
 
         const { secure_url } = await cloudinary.uploader.upload(image.path, {
             transformation: [
@@ -226,12 +226,12 @@ export const removeImageObject = async (req, res) => {
         const image = req.file;
         const plan = req.plan;
 
-        //if (plan !== "premium") {
-          //  return res.json({
-            //    success: false,
-              //  message: "This feature is only available for premium subscriptions."
-            //});
-        //}
+        if (plan !== "premium") {
+          / return res.json({
+               success: false,
+               message: "This feature is only available for premium subscriptions."
+            });
+        }
 
         const { public_id } = await cloudinary.uploader.upload(image.path);
 
@@ -283,9 +283,9 @@ export const resumeReview = async (req, res) => {
         const resume = req.file;
         const plan = req.plan;
 
-        //if (plan !== 'premium') {
-          //  return res.json({ success: false, message: "This feature is only availabel for premium subscriptions." })
-        //}
+        if (plan !== 'premium') {
+            return res.json({ success: false, message: "This feature is only availabel for premium subscriptions." })
+        }
 
         if (resume.size > 5 * 1024 * 1024) {
             return res.json({ success: false, message: "'Resume file size exceeds allowed size (5MB).'" })
