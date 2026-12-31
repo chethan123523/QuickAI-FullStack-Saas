@@ -47,7 +47,7 @@ const BlogTitles = () => {
       </div>
       <p className='mt-6 text-sm font-medium '>Keyword </p>
       <input onChange={(e)=>setInput(e.target.value)} value={input} type="text" className='w-full p-2  px-3 mt-2 outline-none text-sm rounded-md  border border-gray-300'placeholder='The future of artificial  intelligence is...'required/>
-      <p className='mt-4 text-sm font-medium '>Category </p>
+      <p className='mt-4 text-sm font-medium '>Category</p>
       <div className='mt-3 flex gap-3 flex-wrap sm:max-w-full'>
         {blogCategories.map((item)=>(
         <span onClick={()=> setSelectedCategory(item)} className={`text-xs px-4 py-2 border rounded-full cursor-pointer ${selectedCategory=== item ? 'bg-purple-100 text-purple-900':
