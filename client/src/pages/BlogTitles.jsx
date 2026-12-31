@@ -57,7 +57,7 @@ const BlogTitles = () => {
        ) )}      
         </div>
         <br/>
-        <button  disabled={loading} className='w-full flex justify-center  items-center gap-2 
+        <button  disabled={loading} className='w-full flex justify-center  items-center gap-2.3 
         bg-gradient-to-r from-[#C341F6] to-[#8E37EB] text-white px-4 py-2 mt-6 text-sm rounded-lg cursor-pointer'>
           {
             
