@@ -50,7 +50,7 @@ const BlogTitles = () => {
       <p className='mt-4 text-sm font-medium '>Category </p>
       <div className='mt-3 flex gap-3 flex-wrap sm:max-w-full'>
         {blogCategories.map((item)=>(
-        <span onClick={()=> setSelectedCategory(item)} className={`text-xs px-4 py-1 border rounded-full cursor-pointer ${selectedCategory=== item ? 'bg-purple-100 text-purple-900':
+        <span onClick={()=> setSelectedCategory(item)} className={`text-xs px-4 py-2 border rounded-full cursor-pointer ${selectedCategory=== item ? 'bg-purple-100 text-purple-900':
           'text-gray-500 border-gray-500'}`} key={item}>{item}
 
         </span>
